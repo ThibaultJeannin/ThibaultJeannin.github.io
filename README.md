@@ -11,7 +11,7 @@ My research focuses on stochastic analysis and mathematical finance, with a part
 - Julien Guyon, **Thibault Jeannin** and Benjamin Jourdain. [Positivity and Boundedness of Solutions to the Guyon-Lekeufack Volatility Model with General Kernels](https://arxiv.org/abs/2611.19604) (2026).
 - Julien Guyon, **Thibault Jeannin** and Benjamin Jourdain. [The Martingale Property in Volterra Volatility Models](https://arxiv.org/abs/2610.32684) (2026).
 - Arthur Bourdon and **Thibault Jeannin**. [Moments in Rough Bergomi and Boundary Attainment in Rough Heston](https://arxiv.org/abs/2606.07482) (2026).
-- Julien Guyon, **Thibault Jeannin** and Benjamin Jourdain. [On the Surjectivity of the Conditional Expectation Given a Real Random Variable](https://arxiv.org/abs/2508.02416) (2025).
+- Julien Guyon, **Thibault Jeannin** and Benjamin Jourdain. [On the Surjectivity of the Conditional Expectation Given a Real Random Variable](https://arxiv.org/abs/2508.02416) (2025). *Finance and Stochastics* (to appear).
 
 ## PhD project
 
